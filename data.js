@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-11-29 11:33:04
+ * 同步时间戳: 2026-11-30 12:58:17
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-11-29 11:33:04";
+var DATA_SYNC_TIMESTAMP = "2026-11-30 12:58:17";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-11-29 11:33:04",
+  "sync_time": "2026-11-30 12:58:17",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -4405,7 +4405,7 @@ var pricesData = [
 if (typeof window !== "undefined") window.pricesData = pricesData;
 
 // ============================================================================
-// 模块 2：全国官方原厂认证服务网点库 (共 307 家)
+// 模块 2：全国官方原厂认证服务网点库 (共 306 家)
 // ============================================================================
 var storesData = [
   {
@@ -7205,18 +7205,6 @@ var storesData = [
     }
   },
   {
-    "name": "百邦－嘉兴戴梦得店",
-    "type": "Apple 授权服务提供商 (AASP)",
-    "city": "嘉兴",
-    "district": "南湖区",
-    "address": "浙江省嘉兴市南湖区禾兴南路520号戴梦得商场3楼S301",
-    "phone": "0573-82094099",
-    "geo": {
-      "lat": 30.760697,
-      "lng": 120.748958
-    }
-  },
-  {
     "name": "Apple 大连恒隆广场",
     "type": "Apple Store 直营店",
     "city": "大连",
@@ -8206,7 +8194,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-11-29 11:33:04",
+  "sync_time": "2026-11-30 12:58:17",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
