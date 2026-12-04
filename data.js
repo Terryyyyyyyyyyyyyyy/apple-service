@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-12-03 01:39:20
+ * 同步时间戳: 2026-12-04 03:55:30
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-12-03 01:39:20";
+var DATA_SYNC_TIMESTAMP = "2026-12-04 03:55:30";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-12-03 01:39:20",
+  "sync_time": "2026-12-04 03:55:30",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -5028,8 +5028,8 @@ var storesData = [
     "address": "浙江省杭州市上城区解放路251号1幢解百B座3楼321室商铺",
     "phone": "0571-87999858",
     "geo": {
-      "lat": 30.249779,
-      "lng": 120.164826
+      "lat": 30.24978,
+      "lng": 120.164824
     }
   },
   {
@@ -5112,8 +5112,8 @@ var storesData = [
     "address": "浙江省宁波市海曙区南站西路108号复悦城2F-09商铺",
     "phone": "0574-87748755",
     "geo": {
-      "lat": 29.866109,
-      "lng": 121.536121
+      "lat": 29.86612,
+      "lng": 121.536151
     }
   },
   {
@@ -5328,8 +5328,8 @@ var storesData = [
     "address": "北京市海淀区海淀大街3号鼎好DH3大厦B座地下二层206A",
     "phone": "010-61625115",
     "geo": {
-      "lat": 39.977426,
-      "lng": 116.307911
+      "lat": 39.977418,
+      "lng": 116.307902
     }
   },
   {
@@ -5508,8 +5508,8 @@ var storesData = [
     "address": "广东省深圳市龙岗区龙翔大道9009号珠江国际中心11楼1106室",
     "phone": "0755-28351166",
     "geo": {
-      "lat": 22.722707,
-      "lng": 114.250281
+      "lat": 22.722686,
+      "lng": 114.250272
     }
   },
   {
@@ -5688,8 +5688,8 @@ var storesData = [
     "address": "广东省广州市越秀区环市东路362-366号好世界广场2307房",
     "phone": "020-83633688",
     "geo": {
-      "lat": 23.136419,
-      "lng": 113.284875
+      "lat": 23.136407,
+      "lng": 113.284848
     }
   },
   {
@@ -6048,8 +6048,8 @@ var storesData = [
     "address": "湖北省武汉市江汉区解放大道686号武汉世界贸易大厦26层12号",
     "phone": "027-85711628027-85711658",
     "geo": {
-      "lat": 30.579945,
-      "lng": 114.268907
+      "lat": 30.579958,
+      "lng": 114.268919
     }
   },
   {
@@ -6180,8 +6180,8 @@ var storesData = [
     "address": "陕西省西安市雁塔区长安中路30号融通商服服务社购物中心一层050号",
     "phone": "029-87873267",
     "geo": {
-      "lat": 34.21995,
-      "lng": 108.946237
+      "lat": 34.21996,
+      "lng": 108.946257
     }
   },
   {
@@ -6288,8 +6288,8 @@ var storesData = [
     "address": "湖南省长沙市雨花区韶山中路18号中设广场2楼",
     "phone": "0731-85997099",
     "geo": {
-      "lat": 28.16882,
-      "lng": 112.993784
+      "lat": 28.168817,
+      "lng": 112.993783
     }
   },
   {
@@ -6372,8 +6372,8 @@ var storesData = [
     "address": "河南省郑州市二七区民主路10号华润万象城4楼428号",
     "phone": "0371-66219111",
     "geo": {
-      "lat": 34.755334,
-      "lng": 113.660879
+      "lat": 34.75532,
+      "lng": 113.660867
     }
   },
   {
@@ -6588,8 +6588,8 @@ var storesData = [
     "address": "山东省济南市天桥区济泺路96号缤纷五洲商业广场一楼143D号",
     "phone": "0531-88256579",
     "geo": {
-      "lat": 36.69627,
-      "lng": 116.995341
+      "lat": 36.696269,
+      "lng": 116.995346
     }
   },
   {
@@ -7992,8 +7992,8 @@ var storesData = [
     "address": "宁夏回族自治区银川市兴庆区解放西街2号老大楼写字楼15楼1502-1504",
     "phone": "0951-6089966",
     "geo": {
-      "lat": 38.46616,
-      "lng": 106.275443
+      "lat": 38.466155,
+      "lng": 106.275434
     }
   },
   {
@@ -8194,7 +8194,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-12-03 01:39:20",
+  "sync_time": "2026-12-04 03:55:30",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
@@ -8237,23 +8237,23 @@ var APPLECARE_PLANS = {
       "partNumber": "SNH72CH/A"
     },
     "ipad_pro": {
-      "rawPrice": 1399,
-      "priceString": "RMB 1,399 或 RMB 59/月 (24 期)",
+      "rawPrice": 1499,
+      "priceString": "RMB 1,499 或 RMB 63/月 (24 期)",
       "partNumber": "SXQK2CH/A"
     },
     "ipad_air": {
-      "rawPrice": 749,
-      "priceString": "RMB 749",
+      "rawPrice": 799,
+      "priceString": "RMB 799",
       "partNumber": "SCVE3CH/A"
     },
     "ipad_10": {
-      "rawPrice": 649,
-      "priceString": "RMB 649",
+      "rawPrice": 699,
+      "priceString": "RMB 699",
       "partNumber": "SUY32CH/A"
     },
     "macbook_air": {
-      "rawPrice": 1749,
-      "priceString": "RMB 1749 起 ",
+      "rawPrice": 1899,
+      "priceString": "RMB 1899 起 ",
       "partNumber": "SCWA3CH/A"
     },
     "macbook_pro": {
@@ -8445,8 +8445,8 @@ var APPLECARE_PLANS = {
         "period": "3 年期"
       },
       "air_13": {
-        "price": "RMB 1,749",
-        "rawPrice": 1749,
+        "price": "RMB 1,899",
+        "rawPrice": 1899,
         "status": "in_sale",
         "period": "3 年期"
       },
@@ -8471,8 +8471,8 @@ var APPLECARE_PLANS = {
         "period": "2 年期"
       },
       "pro_11": {
-        "price": "RMB 1,399",
-        "rawPrice": 1399,
+        "price": "RMB 1,499",
+        "rawPrice": 1499,
         "status": "in_sale",
         "period": "2 年期"
       },
@@ -8483,14 +8483,14 @@ var APPLECARE_PLANS = {
         "period": "2 年期"
       },
       "air_11": {
-        "price": "RMB 749",
-        "rawPrice": 749,
+        "price": "RMB 799",
+        "rawPrice": 799,
         "status": "in_sale",
         "period": "2 年期"
       },
       "ipad_10": {
-        "price": "RMB 649",
-        "rawPrice": 649,
+        "price": "RMB 699",
+        "rawPrice": 699,
         "status": "in_sale",
         "period": "2 年期"
       },
