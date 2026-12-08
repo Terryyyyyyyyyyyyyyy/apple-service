@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-12-07 12:43:02
+ * 同步时间戳: 2026-12-08 13:57:42
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-12-07 12:43:02";
+var DATA_SYNC_TIMESTAMP = "2026-12-08 13:57:42";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-12-07 12:43:02",
+  "sync_time": "2026-12-08 13:57:42",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -4577,18 +4577,6 @@ var storesData = [
     }
   },
   {
-    "name": "百邦－常州九洲新世界店",
-    "type": "Apple 授权服务提供商 (AASP)",
-    "city": "常州",
-    "district": "天宁区",
-    "address": "江苏省常州市天宁区兰陵北路999号九洲新世界广场L2层056、3/4号",
-    "phone": "0519-85800765",
-    "geo": {
-      "lat": 31.764082,
-      "lng": 119.950172
-    }
-  },
-  {
     "name": "美承－常州江南环球港店",
     "type": "Apple 授权服务提供商 (AASP)",
     "city": "常州",
@@ -6086,6 +6074,18 @@ var storesData = [
     "geo": {
       "lat": 30.558584,
       "lng": 114.336945
+    }
+  },
+  {
+    "name": "酷动－武汉光谷万象天地店－Apple 优质合作商",
+    "type": "Apple 优质合作商 (AASP)",
+    "city": "武汉",
+    "district": "江夏区",
+    "address": "湖北省武汉市江夏区光谷万象天地1楼L120铺",
+    "phone": "027-63499715",
+    "geo": {
+      "lat": 30.461275,
+      "lng": 114.422392
     }
   },
   {
@@ -8194,7 +8194,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-12-07 12:43:02",
+  "sync_time": "2026-12-08 13:57:42",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
