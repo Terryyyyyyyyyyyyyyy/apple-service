@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-12-08 13:57:42
+ * 同步时间戳: 2026-12-09 15:58:00
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-12-08 13:57:42";
+var DATA_SYNC_TIMESTAMP = "2026-12-09 15:58:00";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-12-08 13:57:42",
+  "sync_time": "2026-12-09 15:58:00",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -8194,7 +8194,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-12-08 13:57:42",
+  "sync_time": "2026-12-09 15:58:00",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
