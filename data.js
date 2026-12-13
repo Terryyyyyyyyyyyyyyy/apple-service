@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-12-12 17:45:40
+ * 同步时间戳: 2026-12-13 17:02:14
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-12-12 17:45:40";
+var DATA_SYNC_TIMESTAMP = "2026-12-13 17:02:14";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-12-12 17:45:40",
+  "sync_time": "2026-12-13 17:02:14",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -4405,7 +4405,7 @@ var pricesData = [
 if (typeof window !== "undefined") window.pricesData = pricesData;
 
 // ============================================================================
-// 模块 2：全国官方原厂认证服务网点库 (共 306 家)
+// 模块 2：全国官方原厂认证服务网点库 (共 305 家)
 // ============================================================================
 var storesData = [
   {
@@ -7193,18 +7193,6 @@ var storesData = [
     }
   },
   {
-    "name": "英龙华辰－哈尔滨哈西万达店－Apple 优质合作商",
-    "type": "Apple 优质合作商 (AASP)",
-    "city": "哈尔滨",
-    "district": "南岗区",
-    "address": "黑龙江省哈尔滨市南岗区中兴大道168号1层1005B号",
-    "phone": "0451-86616112",
-    "geo": {
-      "lat": 45.700796,
-      "lng": 126.58921
-    }
-  },
-  {
     "name": "Apple 大连恒隆广场",
     "type": "Apple Store 直营店",
     "city": "大连",
@@ -8194,7 +8182,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-12-12 17:45:40",
+  "sync_time": "2026-12-13 17:02:14",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
