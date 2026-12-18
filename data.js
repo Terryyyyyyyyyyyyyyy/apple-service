@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-12-17 09:17:56
+ * 同步时间戳: 2026-12-18 09:11:10
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-12-17 09:17:56";
+var DATA_SYNC_TIMESTAMP = "2026-12-18 09:11:10";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-12-17 09:17:56",
+  "sync_time": "2026-12-18 09:11:10",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -4405,7 +4405,7 @@ var pricesData = [
 if (typeof window !== "undefined") window.pricesData = pricesData;
 
 // ============================================================================
-// 模块 2：全国官方原厂认证服务网点库 (共 305 家)
+// 模块 2：全国官方原厂认证服务网点库 (共 307 家)
 // ============================================================================
 var storesData = [
   {
@@ -7937,6 +7937,18 @@ var storesData = [
     }
   },
   {
+    "name": "尚派正品－贵阳国贸逸天城店－Apple 优质合作商",
+    "type": "Apple 优质合作商 (AASP)",
+    "city": "贵阳",
+    "district": "南明区",
+    "address": "贵州省贵阳市南明区市南路42号国贸逸天城L1-122",
+    "phone": "0851-85510880",
+    "geo": {
+      "lat": 26.564197,
+      "lng": 106.723433
+    }
+  },
+  {
     "name": "立兴－贵阳智诚潮流汇店",
     "type": "Apple 授权服务提供商 (AASP)",
     "city": "贵阳",
@@ -7970,6 +7982,18 @@ var storesData = [
     "geo": {
       "lat": 34.803284,
       "lng": 113.581912
+    }
+  },
+  {
+    "name": "尚派正品－银川兴庆吾悦店",
+    "type": "Apple 授权服务提供商 (AASP)",
+    "city": "银川",
+    "district": "兴庆区",
+    "address": "宁夏回族自治区银川市兴庆区北京东路857号吾悦广场第一层1078号商铺",
+    "phone": "18995091874",
+    "geo": {
+      "lat": 38.469454,
+      "lng": 106.319478
     }
   },
   {
@@ -8182,7 +8206,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-12-17 09:17:56",
+  "sync_time": "2026-12-18 09:11:10",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
@@ -8198,11 +8222,6 @@ var APPLECARE_PLANS = {
       "rawPrice": 1799,
       "priceString": "RMB 1,799",
       "partNumber": "SHHY3"
-    },
-    "watch_se": {
-      "rawPrice": 649,
-      "priceString": "RMB 649",
-      "partNumber": "SH0H3CH/A"
     },
     "watch_series": {
       "rawPrice": 649,
