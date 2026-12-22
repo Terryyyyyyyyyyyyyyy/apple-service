@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-12-21 10:06:52
+ * 同步时间戳: 2026-12-22 09:51:52
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-12-21 10:06:52";
+var DATA_SYNC_TIMESTAMP = "2026-12-22 09:51:52";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-12-21 10:06:52",
+  "sync_time": "2026-12-22 09:51:52",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -5261,18 +5261,6 @@ var storesData = [
     }
   },
   {
-    "name": "iGallery－北京世贸天阶店－Apple 优质合作商",
-    "type": "Apple 优质合作商 (AASP)",
-    "city": "北京",
-    "district": "朝阳区",
-    "address": "北京市朝阳区光华路9号2号楼1层商业内L114号号2号楼1层商业内L114号",
-    "phone": "010-65872668",
-    "geo": {
-      "lat": 39.916737,
-      "lng": 116.452618
-    }
-  },
-  {
     "name": "iGallery－北京中关村大融城店－Apple 优质合作商",
     "type": "Apple 优质合作商 (AASP)",
     "city": "北京",
@@ -6917,6 +6905,18 @@ var storesData = [
     }
   },
   {
+    "name": "新胜－南昌青山湖万达广场店－Apple 优质合作商",
+    "type": "Apple 优质合作商 (AASP)",
+    "city": "南昌",
+    "district": "青山湖区",
+    "address": "江西省南昌市青山湖区京东南大道1666号万达广场室内步行街1F-1052B号",
+    "phone": "0791-86315506",
+    "geo": {
+      "lat": 28.644214,
+      "lng": 115.963449
+    }
+  },
+  {
     "name": "直信创邺－南昌八一广场店",
     "type": "Apple 授权服务提供商 (AASP)",
     "city": "南昌",
@@ -8206,7 +8206,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-12-21 10:06:52",
+  "sync_time": "2026-12-22 09:51:52",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
