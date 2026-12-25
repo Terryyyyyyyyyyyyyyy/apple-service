@@ -1,17 +1,17 @@
 /**
  * Apple 官方维修价格与服务网点快查 - 核心数据集
  * 直连 Apple 官网官方接口同步生成
- * 同步时间戳: 2026-12-24 09:52:38
+ * 同步时间戳: 2026-12-25 09:54:52
  */
 
-var DATA_SYNC_TIMESTAMP = "2026-12-24 09:52:38";
+var DATA_SYNC_TIMESTAMP = "2026-12-25 09:54:52";
 if (typeof window !== "undefined") window.DATA_SYNC_TIMESTAMP = DATA_SYNC_TIMESTAMP;
 
 // ============================================================================
 // 官方数据最新变动通知记录 (DATA_CHANGELOG)
 // ============================================================================
 var DATA_CHANGELOG = {
-  "sync_time": "2026-12-24 09:52:38",
+  "sync_time": "2026-12-25 09:54:52",
   "has_changes": false,
   "badge_text": "",
   "title": "",
@@ -4405,7 +4405,7 @@ var pricesData = [
 if (typeof window !== "undefined") window.pricesData = pricesData;
 
 // ============================================================================
-// 模块 2：全国官方原厂认证服务网点库 (共 307 家)
+// 模块 2：全国官方原厂认证服务网点库 (共 306 家)
 // ============================================================================
 var storesData = [
   {
@@ -5357,18 +5357,6 @@ var storesData = [
     }
   },
   {
-    "name": "英龙华辰－北京国贸店－Apple 优质合作商",
-    "type": "Apple 优质合作商 (AASP)",
-    "city": "北京",
-    "district": "朝阳区",
-    "address": "北京市朝阳区建国门外大街1号国贸商城3期地下二层3B213",
-    "phone": "010-65059860",
-    "geo": {
-      "lat": 39.912173,
-      "lng": 116.459161
-    }
-  },
-  {
     "name": "Apple 前海壹方城",
     "type": "Apple Store 直营店",
     "city": "深圳",
@@ -6134,6 +6122,18 @@ var storesData = [
     "geo": {
       "lat": 34.237515,
       "lng": 108.893552
+    }
+  },
+  {
+    "name": "尚派正品－西安曲江银泰百货店",
+    "type": "Apple 授权服务提供商 (AASP)",
+    "city": "西安",
+    "district": "雁塔区",
+    "address": "陕西省西安市雁塔区雁南路410号曲江银泰百货A馆1F-002-1",
+    "phone": "029-89552565",
+    "geo": {
+      "lat": 34.200166,
+      "lng": 108.956833
     }
   },
   {
@@ -7637,18 +7637,6 @@ var storesData = [
     }
   },
   {
-    "name": "百邦－温岭店",
-    "type": "Apple 授权服务提供商 (AASP)",
-    "city": "温岭",
-    "district": "温岭中心区",
-    "address": "浙江省台州市温岭市太平街道人民西路164-166号",
-    "phone": "0576-80688660",
-    "geo": {
-      "lat": 28.364068,
-      "lng": 121.362974
-    }
-  },
-  {
     "name": "Apple 温州万象城",
     "type": "Apple Store 直营店",
     "city": "温州",
@@ -8206,7 +8194,7 @@ if (typeof window !== "undefined") window.hotAccessoriesData = hotAccessoriesDat
 // 官方在线商店真实选购价格同步 + 历史停售方案基准 + 全品类自付金统一矩阵
 // ============================================================================
 var APPLECARE_PLANS = {
-  "sync_time": "2026-12-24 09:52:38",
+  "sync_time": "2026-12-25 09:54:52",
   "live_store": {
     "iphone_duo": {
       "rawPrice": 2599,
